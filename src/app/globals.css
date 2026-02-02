@@ -1,0 +1,53 @@
+@layer theme, base, mui, components, utilities;
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+
+  --color-primary: #56aeef;
+  --color-secondary: #2fb9a8;
+  --color-background: #f7fafd;
+  /* --color-primary: 86, 174, 239;
+  --color-secondary: 47, 185, 168; */
+  --font-roboto: var(--font-roboto-flex);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-roboto: var(--font-roboto-flex);
+}
+
+@theme {
+  --color-primary: rgb(var(--color-primary));
+  --color-secondary: rgb(var(--color-secondary));
+  --color-background: rgb(var(--color-background));
+}
+
+/* @media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+} */
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.font-roboto {
+  font-family: var(--font-roboto);
+}
+
+.font-geist-sans {
+  font-family: var(--font-sans);
+}
+
+.font-geist-mono {
+  font-family: var(--font-mono);
+}
